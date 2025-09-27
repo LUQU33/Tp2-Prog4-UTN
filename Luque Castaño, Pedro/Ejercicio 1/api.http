@@ -1,0 +1,29 @@
+@url = http://localhost:3000
+
+### GET para obtener todos los rectangulos
+GET {{url}}/rectangulos
+
+### GET para obtener rectangulo por id
+GET {{url}}/rectangulos/4.5
+
+
+### POST para crear un rectangulo
+POST {{url}}/rectangulos
+Content-Type: application/json
+
+{
+    "base": 5,
+    "altura": 10
+}
+
+### PUT para crear un rectangulo
+PUT {{url}}/rectangulos/2
+Content-Type: application/json
+
+{
+    "base": 1,
+    "altura": 2
+}
+
+### DELETE para borrar un rectangulo 
+DELETE {{url}}/rectangulos/1
