@@ -1,0 +1,34 @@
+@url = http://localhost:3000
+
+### GET para obtener todas las tareas
+GET {{url}}/tareas
+
+### GET filtro tareas completas
+GET {{url}}/tareas?estado=completa
+
+### GET filtro tareas incompletas
+GET {{url}}/tareas?estado=incompleta
+
+### GET para obtener tarea por id
+GET {{url}}/tareas/1
+
+### POST para crear una tarea nueva
+POST {{url}}/tareas
+Content-Type: application/json
+
+{
+    "nombre": "Consumir 2800kcals",
+    "estado": "completa"
+}
+
+### PUT para actualizar una tarea
+PUT {{url}}/tareas/3
+Content-Type: application/json
+
+{
+    "nombre": "Hacer Tp2 de programacionIV",
+    "estado": "incompleta"
+}
+
+### DELETE para eliminar una tarea
+DELETE {{url}}/tareas/3
