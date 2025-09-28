@@ -17,18 +17,18 @@ POST {{url}}/tareas
 Content-Type: application/json
 
 {
-    "nombre": "Consumir 2800kcals",
-    "estado": "completa"
-}
-
-### PUT para actualizar una tarea
-PUT {{url}}/tareas/3
-Content-Type: application/json
-
-{
-    "nombre": "Hacer Tp2 de programacionIV",
+    "nombre": "Realizar 10mil pasos",
     "estado": "incompleta"
 }
 
+### PUT para actualizar una tarea
+PUT {{url}}/tareas/6
+Content-Type: application/json
+
+{
+    "nombre": "Realizar 10mil pasos",
+    "estado": "completa"
+}
+
 ### DELETE para eliminar una tarea
-DELETE {{url}}/tareas/3
+DELETE {{url}}/tareas/4

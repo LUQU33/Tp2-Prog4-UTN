@@ -4,7 +4,7 @@
 GET {{url}}/rectangulos
 
 ### GET para obtener rectangulo por id
-GET {{url}}/rectangulos/4.5
+GET {{url}}/rectangulos/22
 
 
 ### POST para crear un rectangulo
@@ -12,18 +12,18 @@ POST {{url}}/rectangulos
 Content-Type: application/json
 
 {
-    "base": 5,
-    "altura": 10
+    "base": 7,
+    "altura": 20
 }
 
-### PUT para crear un rectangulo
-PUT {{url}}/rectangulos/2
+### PUT para actualizar un rectangulo
+PUT {{url}}/rectangulos/22
 Content-Type: application/json
 
 {
-    "base": 1,
-    "altura": 2
+    "base": 5,
+    "altura": 11
 }
 
 ### DELETE para borrar un rectangulo 
-DELETE {{url}}/rectangulos/1
+DELETE {{url}}/rectangulos/24

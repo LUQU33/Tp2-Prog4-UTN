@@ -1,0 +1,27 @@
+@url = http://localhost:3000
+
+### GET para obtener todas las materias
+GET {{url}}/materias
+
+### GET para obtener materia por id
+GET {{url}}/materias/3
+
+### POST para crear una nueva materia
+POST {{url}}/materias
+Content-Type: application/json
+
+{
+    "nombre": "Metodologias de trabajo"
+}
+
+### PUT para modificar una materia existente
+PUT {{url}}/materias/7
+Content-Type: application/json
+
+{
+    "nombre": "legislacion"
+}
+
+### DELETE para eliminar una materia
+DELETE {{url}}/materias/7
+
